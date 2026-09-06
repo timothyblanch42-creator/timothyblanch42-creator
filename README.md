@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**timothyblanch42-creator/timothyblanch42-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Timothy Blanch 👋
 
-Here are some ideas to get you started:
+### Business & Finance Graduate | Energy & Utilities Career Focus | Capital Project Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Business and Finance graduate interested in building a career in the energy and utilities industry, particularly in project management, operations, contract management, and financial analysis.
+
+I'm developing hands-on analytical projects that explore how data can support decisions around capital projects, contractor performance, cost control, scheduling, and infrastructure investment.
+
+## ⚡ Current Focus
+
+- Energy & utility infrastructure
+- Capital project analytics
+- Project and contract management
+- Financial analysis
+- Contractor performance
+- Excel dashboards & KPI reporting
+- Data-driven decision making
+
+## 📊 Featured Project
+
+### Gas Capital Project & Contractor Analytics Portfolio
+
+A simulated utility capital-project portfolio designed to analyze project costs, forecast variance, schedule performance, change orders, contractor performance, and management exceptions.
+
+The project includes:
+
+- Excel-based project analytics
+- KPI calculations
+- Contractor scorecards
+- Executive dashboard
+- Exception reporting
+- Management-level project brief
+
+👉 [View the Gas Contract Analytics Portfolio](https://github.com/timothyblanch42-creator/gas-contract-analytics-portfolio)
+
+## 🛠 Tools & Skills
+
+**Excel | Financial Analysis | KPI Reporting | Project Analytics | SQL | Power BI**
+
+Currently expanding my skills in data analytics and their application to energy and infrastructure projects.
+
+## 🎯 Career Interests
+
+I'm particularly interested in early-career opportunities involving:
+
+**Energy & Utilities • Capital Projects • Project Management • Operations • Contract Management • Financial Analysis • Infrastructure**
+
+I'm interested in organizations working on grid modernization, energy infrastructure, electrification, and the transition toward a more resilient energy system.
