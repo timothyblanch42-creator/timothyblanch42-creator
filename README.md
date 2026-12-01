@@ -17,7 +17,7 @@ I'm developing hands-on analytical projects that explore how data can support de
 - Excel dashboards & KPI reporting
 - Data-driven decision making
 
-## 📊 Featured Project
+## 📊 Featured Projects
 
 ### Gas Capital Project & Contractor Analytics Portfolio
 
@@ -51,7 +51,7 @@ I'm interested in organizations working on grid modernization, energy infrastruc
 ## Energy Infrastructure Portfolio
 
 - [Integrated Energy Planning & Non-Pipeline Alternatives](energy-infrastructure-portfolio/npa-investment-model/README.md) — simulated 20-year lifecycle cost and emissions comparison using Python, SQL and 81 sensitivity results.
-- [Cast-Iron Gas Main Replacement Estimator V7](energy-infrastructure-portfolio/gas-main-estimator/README.md) — illustrative urban open-cut construction cost and schedule model (workbook upload pending).
+- [Cast-Iron Gas Main Replacement Estimator V7](energy-infrastructure-portfolio/gas-main-estimator/README.md) — illustrative urban open-cut construction cost and schedule model. [Workbook status](energy-infrastructure-portfolio/gas-main-estimator/README.md).
 - [Energy infrastructure portfolio overview](energy-infrastructure-portfolio/README.md)
 - [Utility Capital Project Controls](https://github.com/timothyblanch42-creator/utility-capital-project-controls)
 - [Energy Infrastructure Financial Model](https://github.com/timothyblanch42-creator/energy-infrastructure-financial-model)
