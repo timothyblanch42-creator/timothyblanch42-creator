@@ -47,3 +47,13 @@ I'm particularly interested in early-career opportunities involving:
 **Energy & Utilities • Capital Projects • Project Management • Operations • Contract Management • Financial Analysis • Infrastructure**
 
 I'm interested in organizations working on grid modernization, energy infrastructure, electrification, and the transition toward a more resilient energy system.
+
+## Energy Infrastructure Portfolio
+
+- [Integrated Energy Planning & Non-Pipeline Alternatives](energy-infrastructure-portfolio/npa-investment-model/README.md) — simulated 20-year lifecycle cost and emissions comparison using Python, SQL and 81 sensitivity results.
+- [Cast-Iron Gas Main Replacement Estimator V7](energy-infrastructure-portfolio/gas-main-estimator/README.md) — illustrative urban open-cut construction cost and schedule model (workbook upload pending).
+- [Energy infrastructure portfolio overview](energy-infrastructure-portfolio/README.md)
+- [Utility Capital Project Controls](https://github.com/timothyblanch42-creator/utility-capital-project-controls)
+- [Energy Infrastructure Financial Model](https://github.com/timothyblanch42-creator/energy-infrastructure-financial-model)
+
+All portfolio projects use simulated data and are independent educational demonstrations, not utility-approved work products.
