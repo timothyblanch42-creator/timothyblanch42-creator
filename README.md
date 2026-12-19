@@ -40,6 +40,12 @@ The project includes:
 
 Currently expanding my skills in data analytics and their application to energy and infrastructure projects.
 
+## Leadership & Teamwork
+
+I believe leadership is about making the people around you better. As a collegiate lacrosse athlete, I learned that individual success means more when it contributes to the success of the team. Whether on the field or in the workplace, I strive to support others, share what I learn, and help the team move forward together.
+
+[Watch this short video on the power of teamwork](https://www.instagram.com/reel/DhFD1bDy3O9/)
+
 ## 🎯 Career Interests
 
 I'm particularly interested in early-career opportunities involving:
